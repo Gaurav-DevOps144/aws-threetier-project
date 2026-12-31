@@ -1,4 +1,4 @@
-## AWS & DevOps Capstone Project
+## AWS-Three-Tier-Project
 
 #### End-to-End Cloud Infrastructure, CI/CD Automation & Container Deployment
 
